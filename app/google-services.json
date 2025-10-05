@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1010692615045",
+    "project_id": "rustore-b0f2d",
+    "storage_bucket": "rustore-b0f2d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1010692615045:android:307ae8cbded636fc6172ec",
+        "android_client_info": {
+          "package_name": "ru.nonnull.rustore"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC0f2X0ayKvt6K27EPQtr4CYW7itQpyBpc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
